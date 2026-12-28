@@ -1,5 +1,13 @@
 # tool-registry-heartbeat
 
+> **Retired on 2026-12-28.** Both tasks need Pieces OS, and the company behind it
+> closed on 2026-09-28. Without it, the tasks start and exit without doing
+> anything. The code stays here for reference and gets no more updates.
+>
+> To bring it back: unarchive this repository, get a replacement for the Pieces
+> queries, turn on the two scheduled tasks, and add the service back to the
+> `sovereign-exocortex` launch table (`apps/daemon/src/mishmash-nodes.ts`).
+
 Two unattended Windows Scheduled Tasks that keep a `tool_registry.md` file (a
 Claude Code memory file — an inventory of tools/services with usage triggers)
 alive and evidence-based over time, without needing you to manually update it.
